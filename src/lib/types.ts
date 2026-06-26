@@ -51,11 +51,13 @@ export interface OrdemServico {
   data_previsao?: string
   criado_em: string
   atualizado_em: string
-  // joins
+  // campos da view v_ordens_servico
   cliente_nome?: string
   cliente_telefone?: string
   aparelho_marca?: string
   aparelho_modelo?: string
+  aparelho_imei?: string
+  aparelho_cor?: string
 }
 
 export interface Peca {
