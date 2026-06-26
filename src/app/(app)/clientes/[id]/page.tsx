@@ -27,7 +27,7 @@ export default function DetalheCliente() {
       setCliente(cli as Cliente)
       setForm({
         nome: cli.nome,
-        telefone: cli.telefone,
+        telefone: cli.telefone ?? '',
         email: cli.email ?? '',
         cpf: cli.cpf ?? '',
         endereco: cli.endereco ?? '',

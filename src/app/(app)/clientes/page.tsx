@@ -23,7 +23,7 @@ export default function Clientes() {
   const filtrados = clientes.filter(c =>
     busca === '' ||
     c.nome.toLowerCase().includes(busca.toLowerCase()) ||
-    c.telefone.includes(busca)
+    (c.telefone ?? '').includes(busca)
   )
 
   return (

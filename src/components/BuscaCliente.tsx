@@ -77,7 +77,7 @@ export default function BuscaCliente({ clienteSelecionado, onSelecionar }: Props
       <div className="flex items-center justify-between bg-blue-50 border border-blue-200 rounded-lg px-4 py-3">
         <div>
           <div className="font-medium text-blue-800">{clienteSelecionado.nome}</div>
-          <div className="text-sm text-blue-600">{clienteSelecionado.telefone}</div>
+          {clienteSelecionado.telefone && <div className="text-sm text-blue-600">{clienteSelecionado.telefone}</div>}
         </div>
         <button
           onClick={() => onSelecionar(null)}
@@ -169,7 +169,7 @@ export default function BuscaCliente({ clienteSelecionado, onSelecionar }: Props
               className="w-full text-left px-4 py-3 hover:bg-gray-50 border-b border-gray-100 last:border-0"
             >
               <div className="font-medium text-sm">{c.nome}</div>
-              <div className="text-xs text-gray-500">{c.telefone}</div>
+              {c.telefone && <div className="text-xs text-gray-500">{c.telefone}</div>}
             </button>
           ))}
         </div>
